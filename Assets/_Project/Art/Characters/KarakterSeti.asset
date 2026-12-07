@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38671fd58ef3cc54b981bd10c3715724, type: 3}
+  m_Name: KarakterSeti
+  m_EditorClassIdentifier: Assembly-CSharp::GrandBazaar.CharacterSet
+  models:
+  - {fileID: 6666370650198795433, guid: 7c7c0c64e1d43174a9ab92c41a3e897c, type: 3}
+  - {fileID: 1597729359011672831, guid: 9c67f3b7c9725ca4b9dd36a437e04f31, type: 3}
+  - {fileID: 6415561937286359620, guid: d1255cdc2aa17e64dac91efa5124e941, type: 3}
+  - {fileID: 3560489353750393262, guid: 8cf71091043ddd54d9341585de596b13, type: 3}
+  - {fileID: 4324779109626998850, guid: d985f15668df6d745a55e7bafb01357b, type: 3}
+  - {fileID: 6463178797277354336, guid: fc2efff696743074ebe14a5214e205d8, type: 3}
+  - {fileID: 6971121201570370863, guid: db91a7b2101a20d4cb6d32da43560d1a, type: 3}
+  - {fileID: 3927503875114477191, guid: e760aac9727569a4faff8e529b1f4ebe, type: 3}
+  - {fileID: 9092202679672275406, guid: 03514bc77d960634eb7bebea16b66b4b, type: 3}
+  - {fileID: 1332946792230564792, guid: cab265c9f8731714290ec0a1569e469d, type: 3}
+  controller: {fileID: 9100000, guid: 33a928b7d650c3c45b81e736f105a5b4, type: 2}
+  scale: 0.9015531
+  yOffset: 0
+  soleBelowBoneEnds: 0
+  modelLift:
+  - 0.01975449
+  - 0.024266656
+  - 0.022946022
+  - 0.017691
+  - 0.002778835
+  - 0.025449725
+  - 0.026220096
+  - 0.024431737
+  - 0.024624329
+  - 0.021075124
+  contactShadow: {fileID: 2100000, guid: fcb3f2c8a3263da49a8a8aca5d812686, type: 2}
+  contactShadowSize: {x: 0.6, y: 0.75}

@@ -1,0 +1,50 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MCP (makineye özel yol ve port içerir)
+.mcp.json
+
+# Asset Store packages (licence does not allow redistribution; see README)
+/[Aa]ssets/[Tt]hird[Pp]arty/
+/[Aa]ssets/[Tt]hird[Pp]arty.meta
+
+# Unity test runner leftovers
+/[Aa]ssets/InitTestScene*.unity*
+
+# Builds and local tools
+*.zip
+/.publish.json
+
+# Ucuncu taraf ucretli paket (Asset Store lisansi yeniden dagitima izin vermiyor)
+/Assets/_Project/Hodaart/
+/Assets/_Project/Hodaart.meta

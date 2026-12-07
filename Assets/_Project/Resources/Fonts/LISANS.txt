@@ -1,0 +1,3 @@
+Cinzel (Natanael Gama) ve Montserrat (Julieta Ulanovsky): SIL Open Font License 1.1 — Google Fonts.
+Lucide ikon fontu (lucide-static 0.460.0): ISC License — https://lucide.dev
+Oyuna gömülebilir; lisans metinleri dağıtımla birlikte verilmelidir.
